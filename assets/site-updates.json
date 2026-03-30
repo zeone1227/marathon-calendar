@@ -1,0 +1,127 @@
+{
+  "updated_at": "2026-03-30 15:27",
+  "window_start": "2026-03-30",
+  "window_end": "2026-06-27",
+  "has_previous": true,
+  "summary_note": "与上次导出结果对比",
+  "stats": {
+    "event_count": 134,
+    "added_count": 0,
+    "status_changed_count": 0,
+    "removed_count": 0,
+    "closing_soon_count": 12
+  },
+  "added": [],
+  "status_changed": [],
+  "removed": [],
+  "closing_soon": [
+    {
+      "event_id": "evt_bbdceafb84c13f11",
+      "event_name": "2026一心堂弥勒半程马拉松",
+      "race_date_label": "5月24日",
+      "city_display": "云南省 · 红河哈尼族彝族自治州",
+      "registration_status": "报名中",
+      "registration_close_at": "2026-03-30 23:59",
+      "registration_close_at_iso": "2026-03-30"
+    },
+    {
+      "event_id": "evt_cd67246f5175147e",
+      "event_name": "2026第十一届大觉山半程马拉松",
+      "race_date_label": "5月10日",
+      "city_display": "江西省 · 抚州市",
+      "registration_status": "报名中",
+      "registration_close_at": "2026-03-30 23:59",
+      "registration_close_at_iso": "2026-03-30"
+    },
+    {
+      "event_id": "evt_91aafdc657486b42",
+      "event_name": "2026罗田半程马拉松",
+      "race_date_label": "4月19日",
+      "city_display": "湖北省 · 黄冈市",
+      "registration_status": "待公布",
+      "registration_close_at": "2026-03-30 23:59",
+      "registration_close_at_iso": "2026-03-30"
+    },
+    {
+      "event_id": "evt_51b564bf5c186327",
+      "event_name": "2026营山半程马拉松",
+      "race_date_label": "4月19日",
+      "city_display": "四川省 · 南充市",
+      "registration_status": "待公布",
+      "registration_close_at": "2026-03-30 22:00",
+      "registration_close_at_iso": "2026-03-30"
+    },
+    {
+      "event_id": "evt_d39009f6f4da4f11",
+      "event_name": "2026永州马拉松",
+      "race_date_label": "4月19日",
+      "city_display": "湖南省 · 永州市",
+      "registration_status": "待公布",
+      "registration_close_at": "2026-03-31 17:00",
+      "registration_close_at_iso": "2026-03-31"
+    },
+    {
+      "event_id": "evt_273dd4dccafaa911",
+      "event_name": "2026汶川马拉松",
+      "race_date_label": "4月26日",
+      "city_display": "四川省 · 阿坝藏族羌族自治州",
+      "registration_status": "报名中",
+      "registration_close_at": "2026-03-31 23:59",
+      "registration_close_at_iso": "2026-03-31"
+    },
+    {
+      "event_id": "evt_17761ff763221c72",
+      "event_name": "2026蒙牛宁夏银川马拉松",
+      "race_date_label": "5月17日",
+      "city_display": "宁夏回族自治区 · 银川市",
+      "registration_status": "报名中",
+      "registration_close_at": "2026-03-31 23:59",
+      "registration_close_at_iso": "2026-03-31"
+    },
+    {
+      "event_id": "evt_4d544bc8efb2910f",
+      "event_name": "2026长城马拉松 (天津黄崖关)",
+      "race_date_label": "5月16日",
+      "city_display": "天津市",
+      "registration_status": "报名中",
+      "registration_close_at": "2026-03-31 23:59",
+      "registration_close_at_iso": "2026-03-31"
+    },
+    {
+      "event_id": "evt_871c39b793d6a2a9",
+      "event_name": "2026高平马拉松",
+      "race_date_label": "5月2日",
+      "city_display": "山西省 · 晋城市",
+      "registration_status": "报名中",
+      "registration_close_at": "2026-04-01 18:00",
+      "registration_close_at_iso": "2026-04-01"
+    },
+    {
+      "event_id": "evt_18514b95beeeb145",
+      "event_name": "2026重庆大足龙水湖半程马拉松",
+      "race_date_label": "4月12日",
+      "city_display": "重庆市",
+      "registration_status": "待公布",
+      "registration_close_at": "2026-04-03 00:00",
+      "registration_close_at_iso": "2026-04-03"
+    },
+    {
+      "event_id": "evt_8409333320b84dc2",
+      "event_name": "双星名人·2026青岛西海岸半程马拉松",
+      "race_date_label": "5月17日",
+      "city_display": "山东省 · 青岛市",
+      "registration_status": "报名中",
+      "registration_close_at": "2026-04-03 17:00",
+      "registration_close_at_iso": "2026-04-03"
+    },
+    {
+      "event_id": "evt_f0b5c368ec4add7e",
+      "event_name": "2026萍乡武功山半程马拉松赛",
+      "race_date_label": "4月19日",
+      "city_display": "江西省 · 萍乡市",
+      "registration_status": "报名中",
+      "registration_close_at": "2026-04-05 18:00",
+      "registration_close_at_iso": "2026-04-05"
+    }
+  ]
+}
